@@ -1,0 +1,4 @@
+-r requirements-evaluation.txt
+torch
+monai
+nibabel

@@ -1,0 +1,9 @@
+{
+  "preprocess": {
+    "spacing_mm": [1.0, 1.0, 1.0],
+    "hu_window": [-1000, 400],
+    "bbox_margin": 16,
+    "target_size": [96, 96, 96],
+    "early_fp16": false
+  }
+}

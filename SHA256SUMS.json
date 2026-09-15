@@ -1,0 +1,23 @@
+{
+  ".gitignore": "fd56fe5d622b8408f5a227b5ec12b29d6aa696d722fb8b575dc90f5877a9c10a",
+  "CHANGELOG.md": "66ad080a9a515803443d00ad990c580454fc5a9d2c94f303dac92811e294b1b4",
+  "config/preprocessing.json": "47b723cacaff4e2a18072253210c2ee97af39976fe5990df28ab27a81156870d",
+  "examples/make_synthetic_predictions.py": "1f2bd1e841c4cb46013e3dbf4734aeec4c5006a637b274245626a5ef811a5cbd",
+  "LICENSE": "13b2d2ecfffedc611832808b30a8fe572509ca3e7bbc8d36a3de1d34c3971761",
+  "README.md": "f16ffac3744034962ecd3a2af211df774c1e1ebc93cd37b151bc73f7b9128b70",
+  "README_zh.md": "ffd1ea42e7ef42702b2922c325937db977130164727903d511b2301bef208773",
+  "requirements-evaluation.txt": "a820dbb8415a1cfd1a33d6b1f90d7311b3071b5d11a0b471e0eba157ade66647",
+  "requirements-imaging.txt": "8828455ba0023ee96d9caf757a60e909f24528cf86f4f67c56580cc1070bde67",
+  "requirements-tested-evaluation.txt": "eb1c39e791ef1105bed9b9aea81aad63cab05217d7c7a1b40f19bea11e93357b",
+  "stas_habitat/__init__.py": "d92ea7dbc33f78742c7d5c778f98544fa18f935098d71d7108d3905d2ca995c9",
+  "stas_habitat/_archived_statistics.py": "73a3624702fbecea2ae3a7379091633aedf8ed238f9391248a012e9d414ab3dc",
+  "stas_habitat/centroid_assignment.py": "f92d2d8362e83111a3fb4c95fa3955290191d136034503b58628e17ad72c282f",
+  "stas_habitat/evaluate.py": "0f20453aaf2ac707f0df418623f5068f24d085c0c91efe9059eeafde53b2344e",
+  "stas_habitat/habitat_input.py": "f88f60ad102753033cd4f1131f61272db32d03b74c75fcd8ca99a7f7e0916003",
+  "stas_habitat/models.py": "1f00966fdc1e92d579cf50a401a796eee46414e887e4de2fb35606dbdfd7b75b",
+  "stas_habitat/preprocessing.py": "cfd2bbf3104f3a80f1a541e1df3050a445ad0bf109f9585ed5b3a2de7fcfb39a",
+  "tests/test_centroids.py": "ae81872409727f6bb6236a8b14dc2cc71ad33d71597b37b97d487cffeb7e0f22",
+  "tests/test_evaluation.py": "6a211e1f3aea208e944aa234aaedf77a72351beffc2d73978a8bae0bbeee6977",
+  "tests/test_imaging.py": "3f074a176920d4593fb7dc1baaeea8628c815cb87e6f11bba38cc9ddf9e79b28",
+  "VALIDATION.md": "d8b5f5d18ab3ce7f726a83c75c09a17ff51b630a849d5a9bfb53d92bc632754d"
+}
